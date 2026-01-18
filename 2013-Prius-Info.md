@@ -10,9 +10,12 @@
 - H11 LowBeam 
 - 9005 HiBeam
 
+## AIR FILTER 
+- Purolator 26114
+
 ## Oil Changes
            
-- AIR FILTER= Purolator 26114  
+ 
 - OIL= 0W20    Filter Purolator L14459  or  PL16311  or  FRAM CH10358 OR TG10358
 
 •	Oil drain plug wrench size: 14mm or 9/16 in (always 6 pts socket)
