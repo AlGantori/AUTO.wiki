@@ -18,6 +18,7 @@
 (always use 6 pts socket with NO extension.) M16-1.50 thread
 •	Drain plug faces toward driver side, Lift/Jack from passenger side 
 
+- Lift from the passenger side because the drain plug of the oil pan is on the driver side. 
 
 ## Tires Maintenance
 - Lug Nut size 22 mm 
