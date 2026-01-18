@@ -1,7 +1,7 @@
 ## Vehicle Information:
-Year /:Make: 2005 ODYSSEY HONDA
-Model: ODYSSEY  
-V6 3.5L 
+- Year /:Make: 2005 ODYSSEY HONDA
+- Model: ODYSSEY  
+- V6 3.5L 
 
 ## Bulbs
 - Turn Signal Bulb 7440 Wagner 71977HB Philips 4157NA Sylvania 4157 3157NA 
@@ -27,7 +27,7 @@ Purolator L14459  or  L14610  or  PH3593A or PH7317
 Brake Caliper loosen inside screw with 19 mm crescent wrench, then take two bolts with 14 mm
 
 ## Misc
-Wiper Blades 
+### Wiper Blades 
 - LEFT  26in  
 - RIGHT  22in  
 - REAR  16in
