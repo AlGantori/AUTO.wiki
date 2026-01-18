@@ -9,12 +9,13 @@
 - LicencePlate 194 LED T10 2825
 
 ## AIR FILTER
-- AIR FILTER= Purolator 26114  FRAM CA9997  Cabin=CF10930
+- AIR FILTER= Purolator 26114  FRAM CA9997  
+- Cabin=CF10930
 
 ## Oil Changes
 
 - OIL= 0W20  
-- Filter Purolator L14615 or MGL57055 or FRAM PH25 (could use L14610 L14612)
+- OIL FILTER= Purolator L14615 or MGL57055 or FRAM PH25 (could use L14610 L14612)
 
 - Oil drain plug wrench size: 17mm or 11/16 in 
 (always use 6 pts socket with NO extension.) M16-1.50 thread
