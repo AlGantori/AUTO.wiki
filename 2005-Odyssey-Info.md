@@ -9,10 +9,10 @@
 - Low Beam: 9006/HB4 
 - Hi Beam 9005/HB3
 
-## Oil Changes             
+## Oil Changes    
+- AIR FILTER= FRAM CA100113 Purolator A25651           
 - OIL= 5W20    
-- AIR FILTER= FRAM CA100113 Purolator A25651  
-Purolator L14459  or  L14610  or  PH3593A or PH7317
+- OIL FILTER= Purolator L14459  or  L14610  or  PH3593A or PH7317
 
 
 •	Oil drain plug wrench size: 11/16 in or 17 mm New 1/2 in
