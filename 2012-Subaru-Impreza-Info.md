@@ -14,9 +14,9 @@
 - OIL= 0W20  
 - Filter Purolator L14615 or MGL57055 or FRAM PH25 (could use L14610 L14612)
 
-•	Oil drain plug wrench size: 17mm or 11/16 in 
+- Oil drain plug wrench size: 17mm or 11/16 in 
 (always use 6 pts socket with NO extension.) M16-1.50 thread
-•	Drain plug faces toward driver side, Lift/Jack from passenger side 
+- Drain plug faces toward driver side, Lift/Jack from passenger side 
 
 - Lift from the passenger side because the drain plug of the oil pan is on the driver side. 
 
