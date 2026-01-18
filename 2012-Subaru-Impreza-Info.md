@@ -3,7 +3,7 @@
 - Model: IMPREZA  
 - 2.0L H4      Trim=Premium
 
-## Bulbs
+## Light Bulbs
 - Turn Signal Bulb 7440 Wagner 71977HB Philips 4157NA Sylvania 4157 3157NA
 - Brake and Tailights Bulb 7443 
 - LicencePlate 194 LED T10 2825
