@@ -3,7 +3,7 @@
 - Model: ODYSSEY  
 - V6 3.5L 
 
-## Bulbs
+## Light Bulbs
 - Turn Signal Bulb 7440 Wagner 71977HB Philips 4157NA Sylvania 4157 3157NA 
 - Brake and Tailights Bulb 7443  
 - Low Beam: 9006/HB4 
