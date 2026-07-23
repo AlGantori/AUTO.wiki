@@ -14,7 +14,7 @@
 * H11 LowBeam
 * H9 HiBeam
 
-## AIR FILTER
+## Air Filter
 
 * Purolator A35658 (or Nissan OEM Part # 16546-4BA1J / 16546-4BA1A)
 
