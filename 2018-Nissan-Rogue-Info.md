@@ -18,9 +18,12 @@
 
 * Purolator A35658 (or Nissan OEM Part # 16546-4BA1J / 16546-4BA1A)
 
-## Oil Changes
+## Oil & Oil Filter
+* Oil = 0W-20 Full Synthetic
+* Filter =  Purolator PL14610 or FRAM PH6607 / XG6607
 
-* OIL = 0W-20 Full Synthetic, Filter: Purolator PL14610 or FRAM PH6607 / XG6607
+## Oil Changes Tips
+
 * Oil drain plug wrench size: 14 mm (6-point socket recommended)
 * Drain plug faces toward the rear/passenger side on the oil pan, Jack from front center frame point.
 * Oil Reset (If equipped with dash menu display):
