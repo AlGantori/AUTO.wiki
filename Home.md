@@ -2,7 +2,7 @@ Welcome to the AUTO wiki!
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/0428392d-eaff-4a64-9d44-21280a4936bb" />
 
-https://github.com/AlGantori/AUTO/wiki/2015-Nissan-Rogue-Info
+https://github.com/AlGantori/AUTO/wiki/2018-Nissan-Rogue-Info
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/db6c7013-8a59-4267-afc7-02179cd1b026" />
 
