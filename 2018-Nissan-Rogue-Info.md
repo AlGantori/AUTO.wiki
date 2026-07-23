@@ -1,3 +1,5 @@
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/0428392d-eaff-4a64-9d44-21280a4936bb" />
+
 ## Vehicle Information:
 
 * Year / Make: 2018 NISSAN ROGUE SL
