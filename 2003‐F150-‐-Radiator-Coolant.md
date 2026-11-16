@@ -21,7 +21,7 @@
 
 # Compare
 
-```markdown
+
 Your **2003 Ford F-150 5.4L Triton V8 uses a pressurized Expansion Tank (often called a Degas Bottle)**—not an unpressurized overflow tank. 
 
 In automotive terminology, "traditional reservoir" and "overflow tank" are typically two names for the exact same unpressurized recovery bottle, whereas an "expansion tank" is a completely different pressurized design.
@@ -61,5 +61,3 @@ Because your 2003 5.4L uses a **degas expansion tank**:
 * **Inspect the Tank Seams:** Check the underside and side seams of the white plastic bottle for fine spiderweb cracks or dried white/orange crust—under 16 psi, small cracks open up when hot and let pressure bleed off without leaving a big puddle underneath.
 
 > **⚠️ Pressurized Tank Warning:** Because the reservoir on your 2003 F-150 5.4L is a pressurized degas bottle, never unscrew the cap while the engine is hot or warm. Releasing the 16 psi pressure instantly drops the coolant's boiling point, causing superheated fluid to erupt from the neck.
-
-```
