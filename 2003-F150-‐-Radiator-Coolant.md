@@ -9,6 +9,12 @@
 <img alt="image" src="https://github.com/user-attachments/assets/bbfecaac-f6ba-432c-8aec-458d4accef5c" />
 <img alt="image" src="https://github.com/user-attachments/assets/28bef5b7-c476-4aae-b5ed-a299377c63b1" />
 
+- https://www.youtube.com/watch?v=xzkuFcK4Vec
+![image](http://i.ytimg.com/vi/xzkuFcK4Vec/sddefault.jpg)
+
+
+- https://www.amazon.com/UView-550000-Airlift-Cooling-Checker/dp/B0002SRH5G
+<img alt="image" src="https://github.com/user-attachments/assets/660ceb68-1c5b-42e4-9a15-660471a86643" />
 
 
 # Coolant Reservoir vs Overflow Tank vs Expansion Tank: What's the difference
